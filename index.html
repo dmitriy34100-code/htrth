@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Умный Тренажер 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+</head>
+<body class="theme-default" id="body-theme">
+
+    <div id="app">
+        <!-- Экран выбора категории -->
+        <div id="category-screen" class="screen card">
+            <h1 class="main-title">Выберите направление</h1>
+            <div class="menu-grid">
+                <button class="nav-btn" onclick="selectCategory('math')"><span>🔢</span> Математика</button>
+                <button class="nav-btn" onclick="selectCategory('puzzle')"><span>🧩</span> Головоломка</button>
+                <button class="nav-btn" onclick="selectCategory('letters')"><span>🔤</span> Развивалка</button>
+            </div>
+        </div>
+
+        <!-- Экран выбора возраста -->
+        <div id="age-screen" class="screen card hidden">
+            <h2>Ваш возраст</h2>
+            <div class="age-grid" id="age-buttons"></div>
+        </div>
+
+        <!-- Экран игры -->
+        <div id="game-screen" class="screen card hidden">
+            <div class="game-header">
+                <div class="level-badge">Уровень <span id="level-num">1</span>/50</div>
+                <button class="btn-exit" onclick="location.reload()">✖</button>
+            </div>
+            
+            <div id="task-container">
+                <div id="task-text">Загрузка...</div>
+                <div id="visual-area"></div> 
+                <div class="input-wrapper">
+                    <input type="text" id="answer-input" autocomplete="off" placeholder="Ответ...">
+                    <button id="submit-btn" onclick="checkAnswer()">ОК</button>
+                </div>
+            </div>
+            <div id="feedback"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

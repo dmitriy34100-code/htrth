@@ -1,0 +1,95 @@
+:root {
+    --bg: #e2e8f0;
+    --card: #ffffff;
+    --text: #1e293b;
+    --accent: #3b82f6;
+    --font: 'Inter', sans-serif;
+}
+
+/* --- ТЕМА 2-6 ЛЕТ (ДЕТСКАЯ) --- */
+.theme-kids {
+    --bg: #ffedf9;
+    --card: #ffffff;
+    --text: #ff477e;
+    --accent: #ff85a2;
+    --font: 'Comfortaa', cursive;
+}
+.theme-kids .card { border: 8px solid #ffc2d1; border-radius: 40px; }
+.theme-kids button { border-radius: 30px; box-shadow: 0 8px 0 #ff85a2; }
+
+/* --- ТЕМА 8-16 ЛЕТ (ПОДРОСТКОВАЯ / КИБЕРПАНК) --- */
+.theme-teen {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #38bdf8;
+    --accent: #f472b6;
+    --font: 'Orbitron', sans-serif;
+}
+.theme-teen .card { border: 2px solid var(--text); box-shadow: 0 0 20px rgba(56, 189, 248, 0.3); }
+.theme-teen button { border: 1px solid var(--text); text-transform: uppercase; }
+
+/* --- ТЕМА 18-24 ГОДА (ВЗРОСЛАЯ / МИНИМАЛИЗМ) --- */
+.theme-adult {
+    --bg: #111111;
+    --card: #1a1a1a;
+    --text: #f8fafc;
+    --accent: #10b981;
+    --font: 'Inter', sans-serif;
+}
+.theme-adult .card { border-radius: 0; border-left: 4px solid var(--accent); }
+.theme-adult input { background: transparent; border-bottom: 2px solid var(--accent); border-radius: 0; }
+
+/* ОБЩИЕ СТИЛИ */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    transition: all 0.5s ease;
+    display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;
+}
+
+.card {
+    background: var(--card);
+    padding: 40px;
+    width: 450px;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.hidden { display: none; }
+
+.menu-grid, .age-grid {
+    display: grid; grid-template-columns: 1fr; gap: 15px; margin-top: 20px;
+}
+
+button {
+    padding: 15px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:active { transform: translateY(4px); }
+
+#visual-area {
+    font-size: 36px;
+    margin: 20px 0;
+    letter-spacing: 5px;
+    min-height: 50px;
+}
+
+.input-wrapper { display: flex; gap: 10px; margin-top: 20px; }
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+#feedback { margin-top: 15px; font-weight: bold; height: 20px; }
